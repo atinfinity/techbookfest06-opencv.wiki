@@ -29,6 +29,7 @@ OpenCV 4.0ガイドブック
 * videoモジュール
 * videoioモジュール
 * optflowモジュール
+* rgbdモジュール
 * xfeature2dモジュール
 * ximgprocモジュール
 * opencv_contribへの移動
