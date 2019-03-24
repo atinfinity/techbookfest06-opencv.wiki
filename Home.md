@@ -12,6 +12,49 @@ OpenCV 4.0ガイドブック
 | 価格       | xxxx 円                       |
 
 ## 目次
+### 第1章 OpenCV 4.0変更点ダイジェスト
+#### OpenCVとは
+#### OpenCV 4.0変更点
+* 全般
+* calib3dモジュール
+* coreモジュール
+* cudaモジュール
+* dnnモジュール
+* feature2dモジュール
+* gapiモジュール
+* highguiモジュール
+* imgcodecsモジュール
+* imgprocモジュール
+* objdetectモジュール
+* videoモジュール
+* videoioモジュール
+* optflowモジュール
+* xfeature2dモジュール
+* ximgprocモジュール
+* opencv_contribへの移動
+
+### 第2章 新機能試してみた
+#### coreモジュール
+* YAML入出力パフォーマンス比較
+
+#### dnnモジュール
+* ONNX parser
+* Vulkan backend
+
+#### objdetectモジュール
+* QRコード検出、デコード機能
+
+#### calib3dモジュール
+* calibrateCameraRO
+* findChessboardCornersSB
+
+##### videoioモジュール
+* librealsense経由のキャプチャ
+
+#### gapiモジュール
+
+#### photoモジュール
+* oilPainting
 
 ## サンプルコード
 書籍に掲載しているサンプルコードは以下のリポジトリから入手できます．
