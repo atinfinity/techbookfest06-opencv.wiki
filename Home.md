@@ -12,51 +12,79 @@ OpenCV 4.0ガイドブック
 | 価格       | xxx 円                       |
 
 ## 目次
-### 第1章 OpenCV 4.0変更点ダイジェスト
-#### OpenCVとは
-#### OpenCV 4.0変更点
-* 全般
-* calib3dモジュール
-* coreモジュール
-* cudaモジュール
-* dnnモジュール
-* feature2dモジュール
-* gapiモジュール
-* highguiモジュール
-* imgcodecsモジュール
-* imgprocモジュール
-* objdetectモジュール
-* videoモジュール
-* videoioモジュール
-* optflowモジュール
-* photoモジュール
-* rgbdモジュール
-* xfeature2dモジュール
-* ximgprocモジュール
-* opencv_contribへの移動
+### 第1章 OpenCV とは
 
-### 第2章 新機能試してみた
+### 第2章 OpenCV 4.0変更点、追加機能ダイジェスト
+
+
+#### 全般
+
+#### CMakeオプション変更
+
+#### calib3dモジュール
+* カメラキャリブレーションのアルゴリズム追加
+* チェスボード検出のアルゴリズム追加
+* Undistort処理の移動
+
 #### coreモジュール
-* YAML入出力パフォーマンス比較
+* FP16サポート
+* Wide Universal Intrinsicsサポートの拡充
+* Persistence APIの再実装
+* cv::parallel_for_のHPX backend追加
+
+#### cudaモジュール
 
 #### dnnモジュール
-* ONNX parser
+* Vulkan backend追加
+* blobFromImageのAPI仕様変更
+* ONNX parser追加
+* Deep Learning Deployment Toolkitサポート
+
+#### gapiモジュール
+
+#### highguiモジュール
+
+#### imgcodecsモジュール
+
+#### imgprocモジュール
+* cv::findContoursのAPI仕様変更
+
+#### objdetectモジュール
+* QRコード検出、デコード機能追加
+* CvHaarClassifier削除
+
+#### videoモジュール
+
+#### rgbdモジュール
+* Kinect FusionのCPU、OpenCL実装追加
+
+#### videoioモジュール
+* librealsense対応
+* プロパティ追加
+* 古いフレームワーク使用箇所の削除
+
+#### optflowモジュール
+
+#### ximgprocモジュール
+
+#### photoモジュール
+
+#### opencv_contribへの移動
+
+### 第3章 新機能試してみた
+#### coreモジュール
+* XML読み込みパフォーマンス比較
+
+#### dnnモジュール
+* ONNXフォーマットのモデルロード
 * Vulkan backend
 
 #### objdetectモジュール
 * QRコード検出、デコード機能
 
 #### calib3dモジュール
-* calibrateCameraRO
-* findChessboardCornersSB
-
-##### videoioモジュール
-* librealsense経由のキャプチャ
-
-#### gapiモジュール
-
-#### photoモジュール
-* oilPainting
+* チェスボード検出の新アルゴリズム
+* カメラキャリブレーションの新アルゴリズム
 
 ## サンプルコード
 書籍に掲載しているサンプルコードは以下のリポジトリから入手できます．
