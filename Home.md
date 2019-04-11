@@ -4,6 +4,12 @@ OpenCV 4.0ガイドブック
 
 ## 書籍情報
 
+<table>
+<tr align="center">
+<td><img src="https://github.com/atinfinity/techbookfest06-opencv/wiki/images/front_cover.png" width="320px"></td>
+</tr>
+</table>
+
 | 項目       | 情報                   |
 |:-----------|:-----------------------|
 | タイトル   | OpenCV 4.0ガイドブック |
