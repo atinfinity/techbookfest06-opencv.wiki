@@ -53,6 +53,7 @@ OpenCV 4.0ガイドブック
 #### imgcodecsモジュール
 
 #### imgprocモジュール
+* フィルタ処理のコード整理
 * cv::findContoursのAPI仕様変更
 
 #### objdetectモジュール
